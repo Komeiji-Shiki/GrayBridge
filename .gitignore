@@ -1,0 +1,20 @@
+# build output and machine-specific settings
+GrayBridge/bin/
+GrayBridge/obj/
+GrayBridge/local.settings.ps1
+
+# game code, runtimes and player data never belong here
+decomp/
+runtime/
+BepInEx/
+backup/
+quarantine/
+*.dll
+
+# local output of the API
+shots/
+snapshots/
+*.bridge
+
+__pycache__/
+*.pyc
